@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Мой старт в IT</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+
+        .box {
+            background: #f0f8ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>👋 Привет! Я Алексей</h1>
+    <div class="box">
+        <p>🎯 Цель: научиться создавать инструменты для анализа инвестиций.</p>
+        <p>🗓 Сегодня: <span id="date"></span></p>
+    </div>
+
+    <button onclick="showMessage()">Узнать курс доллара</button>
+    <p id="result"></p>
+
+    <script>
+        // Показываем сегодняшнюю дату
+        document.getElementById('date').textContent = new Date().toLocaleDateString('ru-RU');
+
+        // Простая функция-заглушка
+        function showMessage() {
+            document.getElementById('result').textContent = 'Курс: ~92.5 ₽ (данные обновятся в шаге 5!)';
+        }
+    </script>
+</body>
+
+</html>
